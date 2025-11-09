@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to 3rd Grade! 🦁 Ms. B's Class</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define a custom font for bubble letter effect, though pure bubble letters are hard without a font file. We'll use a rounded, friendly font. */
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Fredoka', sans-serif;
+            background-color: #FDFCEF; /* Very light yellow/cream background */
+        }
+
+        /* Custom Tailwind Configuration for the specific colors and font */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-yellow': '#FFD700', /* Gold/Bright Yellow */
+                        'accent-orange': '#FF8C00', /* Darker Orange */
+                        'section-brown': '#A0522D', /* Sienna/Brown */
+                        'light-cream': '#FDFCEF',
+                        'light-orange': '#FFA07A', /* Light Salmon */
+                        'deep-yellow': '#FFBF00', /* Deeper Yellow */
+                    },
+                    fontFamily: {
+                        bubble: ['Fredoka', 'sans-serif'],
+                    },
+                }
+            }
+        }
+        
+        /* Custom class for the "bubble letter" effect with shadow and rounded look */
+        .bubble-text {
+            text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.2);
+            line-height: 1.1;
+        }
+
+        /* Accessibility: Ensuring text on colored backgrounds is clear */
+        .text-on-dark {
+            color: #FFFFFF;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-primary-yellow p-6 sm:p-10 shadow-lg border-b-8 border-accent-orange">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-5xl sm:text-7xl font-bold text-section-brown bubble-text">
+                Welcome to the 3rd Grade Jungle! 🌿
+            </h1>
+            <p class="mt-2 text-2xl sm:text-3xl text-gray-700">Ms. B's Class of Amazing Explorers!</p>
+            <div class="text-4xl mt-4 space-x-4">
+                <span role="img" aria-label="Lion emoji">🦁</span>
+                <span role="img" aria-label="Monkey emoji">🐒</span>
+                <span role="img" aria-label="Elephant emoji">🐘</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto p-4 sm:p-8 space-y-12">
+        
+        <section id="about-ms-b" class="rounded-2xl shadow-xl p-6 sm:p-8 bg-light-orange border-b-4 border-deep-yellow">
+            <h2 class="text-4xl sm:text-5xl font-extrabold mb-4 text-section-brown bubble-text">
+                About Ms. B 👩‍🏫
+            </h2>
+            <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-8">
+                <div class="w-32 h-32 md:w-40 md:h-40 bg-white rounded-full overflow-hidden border-4 border-deep-yellow flex items-center justify-center text-6xl shadow-md flex-shrink-0">
+                    B
+                </div>
+                <p class="text-lg leading-relaxed text-gray-700">
+                    Hello, **Brave Explorers** and wonderful families! My name is Ms. B, and I am thrilled to be your guide this year. This is my 10th year teaching third grade, and my favorite animal is the **wise owl**! I believe learning should be an adventure filled with curiosity, collaboration, and lots of smiles. Let's make this year the best one yet!
+                </p>
+            </div>
+        </section>
+
+        <section id="our-schedule" class="rounded-2xl shadow-xl p-6 sm:p-8 bg-deep-yellow text-gray-800 border-b-4 border-accent-orange">
+            <h2 class="text-4xl sm:text-5xl font-extrabold mb-4 text-section-brown bubble-text">
+                Our Daily Safari Schedule 🧭
+            </h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-white rounded-lg shadow-md border border-deep-yellow">
+                    <thead class="bg-primary-yellow">
+                        <tr>
+                            <th class="p-3 text-left text-sm font-semibold uppercase tracking-wider rounded-tl-lg">Time</th>
+                            <th class="p-3 text-left text-sm font-semibold uppercase tracking-wider rounded-tr-lg">Activity</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b hover:bg-light-cream">
+                            <td class="p-3 font-semibold">8:00 - 8:15</td>
+                            <td class="p-3">Morning Meeting & Attendance ☀️</td>
+                        </tr>
+                        <tr class="border-b bg-yellow-50 hover:bg-light-cream">
+                            <td class="p-3 font-semibold">8:15 - 9:45</td>
+                            <td class="p-3">Literacy Block (Reading & Writing) 📚</td>
+                        </tr>
+                        <tr class="border-b hover:bg-light-cream">
+                            <td class="p-3 font-semibold">9:45 - 10:45</td>
+                            <td class="p-3">Math Workshop ➕➖</td>
+                        </tr>
+                        <tr class="border-b bg-yellow-50 hover:bg-light-cream">
+                            <td class="p-3 font-semibold">10:45 - 11:30</td>
+                            <td class="p-3">Recess & Lunch 🍎</td>
+                        </tr>
+                        <tr class="border-b hover:bg-light-cream">
+                            <td class="p-3 font-semibold">11:30 - 12:15</td>
+                            <td class="p-3">Science/Social Studies 🌍</td>
+                        </tr>
+                        <tr class="border-b bg-yellow-50 hover:bg-light-cream">
+                            <td class="p-3 font-semibold">12:15 - 1:00</td>
+                            <td class="p-3">Specials (Art, Music, P.E., Library) 🎨</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">1:00 - 1:45</td>
+                            <td class="p-3">Wrap-up & Dismissal Prep 🎒</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="what-we-will-learn" class="rounded-2xl shadow-xl p-6 sm:p-8 bg-section-brown text-white border-b-4 border-light-orange">
+            <h2 class="text-4xl sm:text-5xl font-extrabold mb-4 text-primary-yellow bubble-text">
+                The Explorer's Map: What We Will Learn 🗺️
+            </h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <ul class="space-y-3 p-4 bg-section-brown/90 rounded-lg">
+                    <li class="flex items-start">
+                        <span class="mr-2 text-xl text-primary-yellow">⭐</span>
+                        **Reading:** Mastering chapter books, identifying main ideas, and understanding different genres.
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2 text-xl text-primary-yellow">✍️</span>
+                        **Writing:** Developing multi-paragraph narratives, informative essays, and persuasive letters.
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2 text-xl text-primary-yellow">🔢</span>
+                        **Math:** Multiplication and division facts, fractions, and area/perimeter.
+                    </li>
+                </ul>
+                <ul class="space-y-3 p-4 bg-section-brown/90 rounded-lg">
+                    <li class="flex items-start">
+                        <span class="mr-2 text-xl text-primary-yellow">🔬</span>
+                        **Science:** Life cycles (butterflies!), weather patterns, and forces in motion.
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2 text-xl text-primary-yellow">🏛️</span>
+                        **Social Studies:** Community history, government basics, and different cultures around the world.
+                    </li>
+                    <li class="flex items-start">
+                        <span class="mr-2 text-xl text-primary-yellow">💻</span>
+                        **Technology:** Digital citizenship and basic coding concepts.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="class-rules" class="rounded-2xl shadow-xl p-6 sm:p-8 bg-primary-yellow text-gray-800 border-b-4 border-section-brown">
+            <h2 class="text-4xl sm:text-5xl font-extrabold mb-4 text-accent-orange bubble-text">
+                Our Herd Rules: Be Kind, Be Safe, Be Ready! 🦒
+            </h2>
+            <div class="grid sm:grid-cols-3 gap-6 text-center">
+                <div class="p-4 bg-white rounded-lg shadow-md border-b-4 border-accent-orange">
+                    <p class="text-4xl mb-2">👂</p>
+                    <p class="font-bold text-lg">Listen with Care</p>
+                    <p class="text-sm">Respect the speaker and follow directions.</p>
+                </div>
+                <div class="p-4 bg-white rounded-lg shadow-md border-b-4 border-accent-orange">
+                    <p class="text-4xl mb-2">🤝</p>
+                    <p class="font-bold text-lg">Help Each Other Grow</p>
+                    <p class="text-sm">Be a kind classmate and work as a team.</p>
+                </div>
+                <div class="p-4 bg-white rounded-lg shadow-md border-b-4 border-accent-orange">
+                    <p class="text-4xl mb-2">💡</p>
+                    <p class="font-bold text-lg">Try Your Best</p>
+                    <p class="text-sm">Effort and a growth mindset are key to success.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-to-contact" class="rounded-2xl shadow-xl p-6 sm:p-8 bg-accent-orange text-white border-b-4 border-deep-yellow">
+            <h2 class="text-4xl sm:text-5xl font-extrabold mb-4 text-section-brown bubble-text">
+                Connect with the Watering Hole (School) 📞
+            </h2>
+            <div class="space-y-4 text-lg">
+                <p>We are a **team**! Here is the best way to connect with Ms. B and the school office:</p>
+                <ul class="space-y-3 p-4 bg-accent-orange/90 rounded-lg border-l-4 border-primary-yellow">
+                    <li class="flex items-center">
+                        <span class="mr-3 text-2xl text-primary-yellow">📧</span>
+                        **Email Ms. B:** <a href="mailto:ms.b.teacher@school.edu" class="underline font-semibold hover:text-light-cream transition duration-150">ms.b.teacher@school.edu</a> (Best for non-urgent questions.)
+                    </li>
+                    <li class="flex items-center">
+                        <span class="mr-3 text-2xl text-primary-yellow">📱</span>
+                        **School Phone:** <a href="tel:555-123-4567" class="underline font-semibold hover:text-light-cream transition duration-150">555-123-4567</a> (For absences, pick-up changes, or urgent matters.)
+                    </li>
+                    <li class="flex items-center">
+                        <span class="mr-3 text-2xl text-primary-yellow">📝</span>
+                        **Class Dojo/App:** We use [App Name] for quick updates and photos!
+                    </li>
+                </ul>
+                <p class="text-sm italic pt-2">**Note:** Please call the main office directly for all changes to your child's end-of-day transportation.</p>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="bg-section-brown p-4 text-center text-sm text-light-cream mt-12">
+        &copy; 2025 Ms. B's 3rd Grade Class. Have a Roaring Good Year! 🐯
+    </footer>
+
+    <button id="scrollToTopBtn" onclick="scrollToTop()"
+            class="fixed bottom-4 right-4 bg-primary-yellow text-section-brown p-3 rounded-full shadow-lg hover:bg-accent-orange hover:text-white transition duration-300 hidden">
+        <span class="text-2xl">⬆️</span>
+    </button>
+
+    <script>
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+
+        window.onscroll = function() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                scrollToTopBtn.style.display = 'block';
+            } else {
+                scrollToTopBtn.style.display = 'none';
+            }
+        };
+    </script>
+
+</body>
+</html>
